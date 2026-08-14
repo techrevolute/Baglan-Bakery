@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: #FFFDF7;
+    color: #3D2314;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F9F5EC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D49B27;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B87C1C;
+}
+
+/* Gold Gradient Text */
+.text-gradient-gold {
+  background: linear-gradient(135deg, #D49B27 0%, #F7C85C 50%, #B87C1C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Maroon Card Header */
+.bg-gradient-maroon {
+  background: linear-gradient(135deg, #901C1C 0%, #6B1212 100%);
+}
+
+/* Warm Bakery Shadow */
+.shadow-warm {
+  box-shadow: 0 10px 30px -5px rgba(61, 35, 20, 0.08), 0 4px 12px -2px rgba(144, 28, 28, 0.05);
+}
+
+.shadow-warm-hover:hover {
+  box-shadow: 0 20px 40px -10px rgba(61, 35, 20, 0.15), 0 8px 20px -4px rgba(212, 155, 39, 0.2);
+}
+
+/* Custom Badge Border */
+.badge-border {
+  border: 2px solid #D49B27;
+}
+
+/* Hide scrollbar for horizontal scroll on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

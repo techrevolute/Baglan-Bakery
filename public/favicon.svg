@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="48" fill="#3D2314" stroke="#D49B27" stroke-width="4"/>
+  <path d="M25 55 Q35 30 50 30 Q65 30 75 55 Z" fill="#D49B27"/>
+  <circle cx="35" cy="45" r="4" fill="#FFFDF7"/>
+  <circle cx="50" cy="42" r="4" fill="#FFFDF7"/>
+  <circle cx="65" cy="45" r="4" fill="#FFFDF7"/>
+  <text x="50" y="78" text-anchor="middle" fill="#FFFDF7" font-family="sans-serif" font-weight="bold" font-size="16">BAGLAN</text>
+</svg>

@@ -1,0 +1,136 @@
+export interface Product {
+  id: string;
+  nameMr: string;
+  nameEn: string;
+  category: 'bread' | 'khari' | 'toast' | 'butter' | 'cakes' | 'snacks' | 'others';
+  image: string;
+  secondaryImage?: string;
+  descriptionMr: string;
+  descriptionEn: string;
+  badgeMr?: string;
+  badgeEn?: string;
+  altMr: string;
+  altEn: string;
+}
+
+export const products: Product[] = [
+  {
+    id: 'bread',
+    nameMr: 'ब्रेड',
+    nameEn: 'Bread',
+    category: 'bread',
+    image: '/assets/images/slice_bread_pack.jpg',
+    secondaryImage: '/assets/images/bread_pav_pack1.jpg',
+    descriptionMr: 'दररोज सकाळी ताजे तयार केलेले मऊ आणि अतिशय स्वादिष्ट स्लाइस ब्रेड व लादी पाव.',
+    descriptionEn: 'Freshly baked soft and delicious slice bread & pav prepared fresh every morning.',
+    badgeMr: 'ताजे ब्रेड',
+    badgeEn: 'Fresh Bread',
+    altMr: 'न्यू बागलाण बेकरी - ब्रेड',
+    altEn: 'New Baglan Bakery - Bread',
+  },
+  {
+    id: 'khari',
+    nameMr: 'खारी',
+    nameEn: 'Khari',
+    category: 'khari',
+    image: '/assets/images/gahu_khari_pack.jpg',
+    secondaryImage: '/assets/images/maska_khari_pack.jpg',
+    descriptionMr: 'चहासोबतचा अतिशय कुरकुरीत आणि स्वादिष्ट साथीदार. गव्हाची खारी आणि अस्सल मस्का खारी.',
+    descriptionEn: 'Crisp and flaky bakery favorite, perfect with tea. Available in Wheat & Maska Khari varieties.',
+    badgeMr: 'लोकप्रिय',
+    badgeEn: 'Bestseller',
+    altMr: 'न्यू बागलाण बेकरी - खारी',
+    altEn: 'New Baglan Bakery - Khari',
+  },
+  {
+    id: 'jeera-butter',
+    nameMr: 'जिरा बटर',
+    nameEn: 'Jeera Butter',
+    category: 'butter',
+    image: '/assets/images/jeera_butter.jpg',
+    descriptionMr: 'जिऱ्याचा खमंग सुवास आणि कुरकुरीत बटर बिस्किटे. चहाच्या प्रत्येक चुसकीची लज्जत वाढवणारा पदार्थ.',
+    descriptionEn: 'Savory cumin-infused butter biscuits with a crunch. Ideal companion for daily tea time.',
+    badgeMr: 'खमंग चव',
+    badgeEn: 'Savory Special',
+    altMr: 'न्यू बागलाण बेकरी - जिरा बटर',
+    altEn: 'New Baglan Bakery - Jeera Butter',
+  },
+  {
+    id: 'nankatai',
+    nameMr: 'नानकटाई',
+    nameEn: 'Nankatai',
+    category: 'snacks',
+    image: '/assets/images/nankatai_fresh.jpg',
+    descriptionMr: 'तोंडात टाकताच विरघळणारी पारंपरिक चविष्ट नानकटाई बिस्किटे. अस्सल गावरान बेकरी चव.',
+    descriptionEn: 'Melt-in-your-mouth traditional Indian shortbread cookies baked with ghee and cardamom.',
+    badgeMr: 'पारंपरिक चव',
+    badgeEn: 'Traditional',
+    altMr: 'न्यू बागलाण बेकरी - नानकटाई',
+    altEn: 'New Baglan Bakery - Nankatai',
+  },
+  {
+    id: 'cake',
+    nameMr: 'केक',
+    nameEn: 'Cake',
+    category: 'cakes',
+    image: '/assets/images/bakery_cake.jpg',
+    descriptionMr: 'वाढदिवस, वर्धापनदिन आणि खास प्रसंगांसाठी ताजे आणि सुंदर डिझाईन केलेले लज्जतदार केक.',
+    descriptionEn: 'Freshly prepared celebration cakes for birthdays, anniversaries and special family occasions.',
+    badgeMr: 'खास प्रसंग',
+    badgeEn: 'Celebration',
+    altMr: 'न्यू बागलाण बेकरी - केक',
+    altEn: 'New Baglan Bakery - Cake',
+  },
+  {
+    id: 'toast',
+    nameMr: 'टोस्ट',
+    nameEn: 'Toast',
+    category: 'toast',
+    image: '/assets/images/gahu_toast_pack.jpg',
+    descriptionMr: 'शुद्ध गव्हाच्या पिठापासून बनवलेले कुरकुरीत आणि पौष्टिक टोस्ट. दररोजच्या सकाळच्या चहासोबत उत्तम.',
+    descriptionEn: 'Crunchy and wholesome wheat toast made with quality wheat flour. Healthy tea-time favorite.',
+    badgeMr: '100% गहू',
+    badgeEn: '100% Wheat',
+    altMr: 'न्यू बागलाण बेकरी - टोस्ट',
+    altEn: 'New Baglan Bakery - Toast',
+  },
+  {
+    id: 'donuts',
+    nameMr: 'डोनट्स',
+    nameEn: 'Donuts',
+    category: 'snacks',
+    image: '/assets/images/bakery_donuts.jpg',
+    descriptionMr: 'लहान मुलांचे आणि सर्वांचे आवडते चविष्ट चॉकलेट व विविध फ्लेव्हर्सचे ताजे डोनट्स.',
+    descriptionEn: 'Soft and delicious glazed donuts with chocolate toppings, loved by kids and adults alike.',
+    badgeMr: 'लहान मुलांची आवड',
+    badgeEn: 'Kids Favorite',
+    altMr: 'न्यू बागलाण बेकरी - डोनट्स',
+    altEn: 'New Baglan Bakery - Donuts',
+  },
+  {
+    id: 'naan',
+    nameMr: 'नान',
+    nameEn: 'Naan',
+    category: 'bread',
+    image: '/assets/images/bakery_naan.jpg',
+    descriptionMr: 'अस्सल बेकरी पद्धतीने बनवलेले मऊ मावा नान व चविष्ट बेकरी नान. कौटुंबिक जेवणासाठी उत्तम.',
+    descriptionEn: 'Artisanal baked sweet mawa naan roti with sesame seeds, freshly baked for your meals and tea-time.',
+    badgeMr: 'विशेष प्रकार',
+    badgeEn: 'Specialty',
+    altMr: 'न्यू बागलाण बेकरी - नान',
+    altEn: 'New Baglan Bakery - Naan',
+  },
+  {
+    id: 'other-products',
+    nameMr: 'इतर बेकरी पदार्थ',
+    nameEn: 'Other Bakery Products',
+    category: 'others',
+    image: '/assets/images/baglan_banner_main.jpg',
+    descriptionMr: 'क्रीम रोल, विविध बिस्किटे, शेव, खारी प्रकार आणि ताज्या बेकरी पदार्थांचे विपुल प्रकार दुकानात उपलब्ध.',
+    descriptionEn: 'Cream rolls, assorted biscuits, bakery snacks, roll options and daily fresh bakery delights in store.',
+    badgeMr: 'विपुल प्रकार',
+    badgeEn: 'Wide Variety',
+    altMr: 'न्यू बागलाण बेकरी - इतर बेकरी पदार्थ',
+    altEn: 'New Baglan Bakery - Other Bakery Products',
+  },
+];
